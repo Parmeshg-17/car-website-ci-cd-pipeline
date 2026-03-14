@@ -1,0 +1,124 @@
+.car-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.car-card:hover {
+  box-shadow: var(--hover-shadow);
+  transform: translateY(-8px);
+}
+
+.car-card.hovered {
+  box-shadow: var(--hover-shadow);
+}
+
+.car-image {
+  position: relative;
+  overflow: hidden;
+  height: 250px;
+  background: linear-gradient(135deg, var(--light-gray) 0%, #e0e0e0 100%);
+}
+
+.car-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.car-card:hover .car-image img {
+  transform: scale(1.1);
+}
+
+.car-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: var(--accent-color);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.car-info {
+  padding: 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.car-info h3 {
+  font-size: 1.5rem;
+  margin-bottom: 4px;
+  color: var(--primary-color);
+}
+
+.model {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+}
+
+.specs-quick {
+  display: flex;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.specs-quick span {
+  background-color: var(--light-gray);
+  padding: 6px 10px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.car-price {
+  font-size: 1.8rem;
+  color: var(--accent-color);
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.btn-details {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-top: auto;
+}
+
+.btn-details:hover {
+  background-color: var(--secondary-color);
+  transform: translateX(2px);
+}
+
+@media (max-width: 768px) {
+  .car-image {
+    height: 200px;
+  }
+
+  .car-info h3 {
+    font-size: 1.3rem;
+  }
+
+  .car-price {
+    font-size: 1.5rem;
+  }
+}
